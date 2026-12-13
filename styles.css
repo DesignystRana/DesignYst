@@ -303,3 +303,40 @@ body.editor-active [data-editor-target="true"]:focus{outline:2px solid #e50914;b
 .longform-filter.active small{color:#ffe0e0}
 .longform-empty{padding:34px 20px;border:1px dashed #393939;color:#888;text-align:center;font-size:13px;line-height:1.7}
 @media(max-width:600px){.longform-filters{gap:7px;padding:11px}.longform-filter{padding:9px 10px;font-size:9px;gap:7px}}
+
+
+/* Premium, readable long-form category filters */
+.longform-filters{
+  display:flex;flex-wrap:wrap;gap:12px;margin:0 0 28px;padding:20px;
+  border:1px solid #5a2429;border-radius:12px;
+  background:linear-gradient(135deg,#171012 0%,#100e0f 55%,#171012 100%);
+  box-shadow:0 0 0 1px #e5091412,inset 0 1px 0 #ffffff0a,0 12px 30px #0006;
+}
+.longform-filter{
+  display:inline-flex;align-items:center;justify-content:center;gap:12px;
+  min-height:48px;padding:12px 18px;border:1px solid #71343a;border-radius:7px;
+  background:#171214;color:#f0e9ea;font:600 13px 'DM Mono',monospace;
+  letter-spacing:.25px;line-height:1.25;
+  transition:transform .2s ease,background .2s ease,border-color .2s ease,box-shadow .2s ease,color .2s ease;
+}
+.longform-filter small{
+  display:inline-flex;align-items:center;justify-content:center;min-width:23px;min-height:23px;
+  padding:2px 6px;border:1px solid #6b3036;border-radius:5px;background:#2a171a;
+  color:#ff9aa0;font:700 11px 'DM Mono',monospace;
+}
+.longform-filter:hover{
+  transform:translateY(-2px);border-color:#ff3944;background:#2a1417;color:#fff;
+  box-shadow:0 0 0 2px #e5091420,0 5px 18px #e5091420;
+}
+.longform-filter.active{
+  border-color:#ff424b;background:linear-gradient(135deg,#f01420,#b90812);color:#fff;
+  box-shadow:0 0 0 2px #e5091428,0 0 22px #e5091455,inset 0 1px 0 #ffffff35;
+}
+.longform-filter.active small{border-color:#ffffff55;background:#ffffff20;color:#fff}
+.longform-filter:focus-visible{outline:2px solid #ff6971;outline-offset:3px}
+@media(max-width:600px){
+  .longform-filters{gap:9px;padding:14px;margin-bottom:22px}
+  .longform-filter{min-height:44px;padding:10px 13px;font-size:11px;gap:9px}
+  .longform-filter small{font-size:10px;min-width:21px;min-height:21px}
+}
+@media(prefers-reduced-motion:reduce){.longform-filter{transition:none}}
