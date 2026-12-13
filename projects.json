@@ -5,110 +5,128 @@
       "title": "Video 01",
       "category": "Videos",
       "url": "https://youtu.be/V_6qKFGCC10",
-      "type": "landscape"
+      "type": "landscape",
+      "subcategory": "Other Projects"
     },
     {
       "title": "Video 02",
       "category": "Videos",
       "url": "https://youtu.be/LUy_RV3Zrgk",
-      "type": "landscape"
+      "type": "landscape",
+      "subcategory": "Other Projects"
     },
     {
       "title": "Video 03",
       "category": "Videos",
       "url": "https://drive.google.com/file/d/1AXdbmocRzGTrFwhQwxnrM2LEy0fBudux/view?usp=sharing",
-      "type": "landscape"
+      "type": "landscape",
+      "subcategory": "Other Projects"
     },
     {
       "title": "Talking Head 01",
       "category": "Videos",
       "url": "https://youtu.be/QidmYe2rPLw",
-      "type": "landscape"
+      "type": "landscape",
+      "subcategory": "Tech & Talking"
     },
     {
       "title": "Talking Head 02",
       "category": "Videos",
       "url": "https://youtu.be/9mfr4TNm_7s",
-      "type": "landscape"
+      "type": "landscape",
+      "subcategory": "Tech & Talking"
     },
     {
       "title": "Talking Head 03",
       "category": "Videos",
       "url": "https://youtu.be/Dut7LGmQnMc",
-      "type": "landscape"
+      "type": "landscape",
+      "subcategory": "Tech & Talking"
     },
     {
       "title": "Talking Head 04",
       "category": "Videos",
       "url": "https://youtu.be/SwVmBRHuOxU",
       "type": "landscape",
-      "note": "Also supplied in Gaming; listed once here to avoid duplication."
+      "note": "Also supplied in Gaming; listed once here to avoid duplication.",
+      "subcategory": "Tech & Talking"
     },
     {
       "title": "Talking Head 05",
       "category": "Videos",
       "url": "https://youtu.be/LGM7P_-APhM",
-      "type": "landscape"
+      "type": "landscape",
+      "subcategory": "Tech & Talking"
     },
     {
       "title": "Faceless Motion 01",
       "category": "Videos",
       "url": "https://youtu.be/itjriqWSrbs",
-      "type": "landscape"
+      "type": "landscape",
+      "subcategory": "Faceless Motion"
     },
     {
       "title": "Faceless Motion 02",
       "category": "Videos",
       "url": "https://youtu.be/5Fom4GF6EWo",
-      "type": "landscape"
+      "type": "landscape",
+      "subcategory": "Faceless Motion"
     },
     {
       "title": "Faceless Motion 03",
       "category": "Videos",
       "url": "https://youtu.be/RDy6XZ0r7dA",
-      "type": "landscape"
+      "type": "landscape",
+      "subcategory": "Faceless Motion"
     },
     {
       "title": "Animation 01",
       "category": "Videos",
       "url": "https://youtu.be/YnNAUj-R0Eo",
-      "type": "landscape"
+      "type": "landscape",
+      "subcategory": "Animation"
     },
     {
       "title": "Animation 02",
       "category": "Videos",
       "url": "https://youtu.be/v5lcl2SXe2g",
-      "type": "landscape"
+      "type": "landscape",
+      "subcategory": "Animation"
     },
     {
       "title": "Animation 03",
       "category": "Videos",
       "url": "https://youtu.be/exj7cKR0YEc",
-      "type": "landscape"
+      "type": "landscape",
+      "subcategory": "Animation"
     },
     {
       "title": "AI Creation 01",
       "category": "Videos",
       "url": "https://youtu.be/PshLjAvii3M",
-      "type": "landscape"
+      "type": "landscape",
+      "subcategory": "AI & Experimental"
     },
     {
       "title": "AI Creation 02",
       "category": "Videos",
       "url": "https://youtu.be/5GLLWNDM_hQ",
-      "type": "landscape"
+      "type": "landscape",
+      "subcategory": "AI & Experimental"
     },
     {
       "title": "Gaming 01",
       "category": "Videos",
       "url": "https://youtu.be/tRtMZpRF8SU",
-      "type": "landscape"
+      "type": "landscape",
+      "subcategory": "Gaming & Gameplay"
     },
     {
       "title": "Gaming 03",
       "category": "Videos",
       "url": "https://youtu.be/iEFSS5bZ4DU",
-      "type": "landscape"
+      "type": "landscape",
+      "subcategory": "Gaming & Gameplay"
     },
     {
       "title": "Podcast Short 01",
