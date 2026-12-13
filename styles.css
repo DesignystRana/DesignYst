@@ -293,3 +293,13 @@ body.editor-active [data-editor-target="true"]:focus{outline:2px solid #e50914;b
 .contact .call-button{background:#1a73e8;color:#fff;padding:16px 22px;display:inline-flex;align-items:center;justify-content:center;font-weight:800}
 .contact .call-button span{color:#fff}
 .contact .call-button:hover{background:#2b86ff;color:#fff}
+
+/* Long-form video subcategory filters */
+.longform-filters{display:flex;flex-wrap:wrap;gap:9px;margin:0 0 24px;padding:15px;border:1px solid #292929;background:linear-gradient(110deg,#111,#171112);border-radius:8px}
+.longform-filter{display:inline-flex;align-items:center;gap:10px;padding:10px 13px;border:1px solid #333;border-radius:4px;background:#101010;color:#c9c9c9;font:10px 'DM Mono',monospace;letter-spacing:.35px;transition:background .2s,border-color .2s,color .2s}
+.longform-filter small{color:#777;font-size:9px}
+.longform-filter:hover{border-color:#8b3439;color:#fff}
+.longform-filter.active{background:#e50914;border-color:#e50914;color:#fff}
+.longform-filter.active small{color:#ffe0e0}
+.longform-empty{padding:34px 20px;border:1px dashed #393939;color:#888;text-align:center;font-size:13px;line-height:1.7}
+@media(max-width:600px){.longform-filters{gap:7px;padding:11px}.longform-filter{padding:9px 10px;font-size:9px;gap:7px}}
