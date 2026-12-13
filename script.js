@@ -24,6 +24,17 @@ function thumb(id){
     ? `https://drive.google.com/thumbnail?id=${id.slice(6)}&sz=w400`
     : `https://i.ytimg.com/vi/${id}/hqdefault.jpg`;
 }
+let activeLongFormCategory = "All";
+const longFormCategories = [
+  "Tech & Talking",
+  "Vlog",
+  "Faceless Motion",
+  "Animation",
+  "Podcast",
+  "Gaming & Gameplay",
+  "AI & Experimental",
+  "Other Projects"
+];
 function renderProjects(){
   const root=document.getElementById("project-sections");
   root.innerHTML="";
@@ -38,20 +49,53 @@ function renderProjects(){
     group.className="work-category"+(category==="Shorts"?" shorts-category":category==="Design"?" design-category":category==="Motion & Effect"?" motion-effect-category":"");
     const heading=document.createElement("div");
     heading.className="work-category-heading";
-    heading.innerHTML='<div><p class="eyebrow">CATEGORY / '+String(sectionIndex+1).padStart(2,"0")+'</p><h3>'+category+'<span class="red-dot">.</span></h3></div><span class="section-count">'+String(items.length).padStart(2,"0")+(category==="Design"?" DESIGNS":" VIDEOS")+'</span>';
+    const displayCategory=category==="Videos"?"Long-form Videos":category;
+    heading.innerHTML='<div><p class="eyebrow">CATEGORY / '+String(sectionIndex+1).padStart(2,"0")+'</p><h3>'+displayCategory+'<span class="red-dot">.</span></h3></div><span class="section-count">'+String(items.length).padStart(2,"0")+(category==="Design"?" DESIGNS":" VIDEOS")+'</span>';
+    group.appendChild(heading);
+
+    let visibleItems=items;
+    if(category==="Videos"){
+      const filters=document.createElement("div");
+      filters.className="longform-filters";
+      ["All",...longFormCategories].forEach(label=>{
+        const count=label==="All"?items.length:items.filter(p=>(p.subcategory||"Other Projects")===label).length;
+        const button=document.createElement("button");
+        button.type="button";
+        button.className="longform-filter"+(activeLongFormCategory===label?" active":"");
+        button.setAttribute("aria-pressed",String(activeLongFormCategory===label));
+        button.innerHTML='<span>'+label+'</span><small>'+count+'</small>';
+        button.addEventListener("click",()=>{
+          activeLongFormCategory=label;
+          renderProjects();
+        });
+        filters.appendChild(button);
+      });
+      group.appendChild(filters);
+      if(activeLongFormCategory!=="All"){
+        visibleItems=items.filter(p=>(p.subcategory||"Other Projects")===activeLongFormCategory);
+      }
+    }
+
     const grid=document.createElement("div");
     grid.className="project-grid";
-    items.forEach((p,i)=>{
+    visibleItems.forEach((p,i)=>{
       const id=youtubeId(p.url);
       const card=document.createElement("button");
       card.className="project-card "+(p.type==="portrait"?"portrait":"");
       card.setAttribute("aria-label","Play "+p.title);
-      card.innerHTML='<div class="thumb-wrap"><img loading="lazy" src="'+thumb(id)+'" alt="'+p.title+' thumbnail"><span class="thumb-play"><span>▶</span></span></div><div class="card-meta"><div><div class="card-title">'+p.title+'</div><div class="card-type">'+category+'</div></div><span class="card-index">'+String(i+1).padStart(2,"0")+'</span></div>';
+      const cardCategory=category==="Videos"?(p.subcategory||"Other Projects"):category;
+      card.innerHTML='<div class="thumb-wrap"><img loading="lazy" src="'+thumb(id)+'" alt="'+p.title+' thumbnail"><span class="thumb-play"><span>▶</span></span></div><div class="card-meta"><div><div class="card-title">'+p.title+'</div><div class="card-type">'+cardCategory+'</div></div><span class="card-index">'+String(i+1).padStart(2,"0")+'</span></div>';
       card.addEventListener("click",()=>openPlayer(p.url,p.type));
       grid.appendChild(card);
     });
-    group.appendChild(heading);
-    group.appendChild(grid);
+    if(!visibleItems.length){
+      const empty=document.createElement("p");
+      empty.className="longform-empty";
+      empty.textContent="No videos added to this section yet. New work will appear here.";
+      group.appendChild(empty);
+    }else{
+      group.appendChild(grid);
+    }
     library.appendChild(group);
   });
   root.appendChild(library);
