@@ -340,3 +340,13 @@ body.editor-active [data-editor-target="true"]:focus{outline:2px solid #e50914;b
   .longform-filter small{font-size:10px;min-width:21px;min-height:21px}
 }
 @media(prefers-reduced-motion:reduce){.longform-filter{transition:none}}
+
+/* Shorts category filters - matching the long-form portfolio controls */
+.shorts-filters{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 25px;padding:16px;border:1px solid rgba(229,9,20,.48);background:linear-gradient(110deg,#120e0f,#191112);border-radius:9px;box-shadow:0 0 18px rgba(229,9,20,.07)}
+.shorts-filter{display:inline-flex;align-items:center;gap:11px;padding:12px 15px;border:1px solid #653137;border-radius:5px;background:#151112;color:#f0e8e8;font:12px 'DM Mono',monospace;letter-spacing:.3px;cursor:pointer;transition:all .22s ease}
+.shorts-filter span{font-size:12px;font-weight:600}
+.shorts-filter small{color:#d18b91;font-size:11px}
+.shorts-filter:hover{border-color:#ff4652;background:#281416;color:#fff;box-shadow:0 0 12px rgba(229,9,20,.16)}
+.shorts-filter.active{background:#e50914;border-color:#ff626b;color:#fff;box-shadow:0 0 16px rgba(229,9,20,.3)}
+.shorts-filter.active small{color:#fff}
+@media(max-width:600px){.shorts-filters{gap:8px;padding:12px}.shorts-filter{padding:10px 11px;gap:8px}.shorts-filter span{font-size:11px}}
