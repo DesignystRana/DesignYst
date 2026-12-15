@@ -132,67 +132,78 @@
       "title": "Podcast Short 01",
       "category": "Shorts",
       "url": "https://youtube.com/shorts/wPquLkUiJ-Q",
-      "type": "portrait"
+      "type": "portrait",
+      "subcategory": "Tech & Talking Head"
     },
     {
       "title": "Podcast Short 02",
       "category": "Shorts",
       "url": "https://youtube.com/shorts/2p42OJNP6lM",
-      "type": "portrait"
+      "type": "portrait",
+      "subcategory": "Tech & Talking Head"
     },
     {
       "title": "Tech Short 01",
       "category": "Shorts",
       "url": "https://youtube.com/shorts/2qjz95t8bfk",
-      "type": "portrait"
+      "type": "portrait",
+      "subcategory": "Tech & Talking Head"
     },
     {
       "title": "Tech Short 02",
       "category": "Shorts",
       "url": "https://youtube.com/shorts/sKeTJ0NB3Jg",
-      "type": "portrait"
+      "type": "portrait",
+      "subcategory": "Tech & Talking Head"
     },
     {
       "title": "Real Estate Short 01",
       "category": "Shorts",
       "url": "https://youtube.com/shorts/ha28t5BeiXs",
-      "type": "portrait"
+      "type": "portrait",
+      "subcategory": "Real Estate"
     },
     {
       "title": "Gaming Short 01",
       "category": "Shorts",
       "url": "https://youtube.com/shorts/asopuTz-gmA",
-      "type": "portrait"
+      "type": "portrait",
+      "subcategory": "Gaming"
     },
     {
       "title": "Gaming Short 02",
       "category": "Shorts",
       "url": "https://youtube.com/shorts/ZaqOWHUSb78",
-      "type": "portrait"
+      "type": "portrait",
+      "subcategory": "Gaming"
     },
     {
       "title": "Gaming Short 03",
       "category": "Shorts",
       "url": "https://youtube.com/shorts/ghbX1WfKIHc",
-      "type": "portrait"
+      "type": "portrait",
+      "subcategory": "Gaming"
     },
     {
       "title": "Tech Short 03",
       "category": "Shorts",
       "url": "https://drive.google.com/file/d/1EUySYI-5Zek_D6so-z5ubqHtG_tAPiPS/view?usp=sharing",
-      "type": "portrait"
+      "type": "portrait",
+      "subcategory": "Tech & Talking Head"
     },
     {
       "title": "Talking Head Short 01",
       "category": "Shorts",
       "url": "https://drive.google.com/file/d/1iQrjxRxM_pu457l1YnTOfyrc8N5lYlnQ/view?usp=sharing",
-      "type": "portrait"
+      "type": "portrait",
+      "subcategory": "Tech & Talking Head"
     },
     {
       "title": "Talking Head Short 02",
       "category": "Shorts",
       "url": "https://youtube.com/shorts/6zTs2WamOr8",
-      "type": "portrait"
+      "type": "portrait",
+      "subcategory": "Tech & Talking Head"
     },
     {
       "title": "Design 01",
@@ -324,7 +335,8 @@
       "title": "Super Hero",
       "category": "Shorts",
       "url": "https://youtube.com/shorts/5CwDwLJckto?feature=share",
-      "type": "portrait"
+      "type": "portrait",
+      "subcategory": "Other Shorts"
     },
     {
       "title": "Viral Effect",
@@ -421,7 +433,8 @@
       "title": "Short 01",
       "category": "Shorts",
       "url": "https://youtube.com/shorts/nVQmvuFMKR8",
-      "type": "portrait"
+      "type": "portrait",
+      "subcategory": "Other Shorts"
     },
     {
       "title": "AI Creation 03",
