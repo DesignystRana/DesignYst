@@ -25,6 +25,8 @@ function thumb(id){
     : `https://i.ytimg.com/vi/${id}/hqdefault.jpg`;
 }
 let activeLongFormCategory = "All";
+let activeShortsCategory = "All";
+const shortsCategories = ["Tech & Talking Head","Real Estate","Gaming","Other Shorts"];
 const longFormCategories = [
   "Tech & Talking",
   "Vlog",
@@ -54,25 +56,31 @@ function renderProjects(){
     group.appendChild(heading);
 
     let visibleItems=items;
-    if(category==="Videos"){
+    if(category==="Videos" || category==="Shorts"){
+      const isShorts=category==="Shorts";
+      const filterClass=isShorts?"shorts-filters":"longform-filters";
+      const filterState=isShorts?activeShortsCategory:activeLongFormCategory;
+      const filterCategories=isShorts?shortsCategories:longFormCategories;
+      const fallback=isShorts?"Other Shorts":"Other Projects";
       const filters=document.createElement("div");
-      filters.className="longform-filters";
-      ["All",...longFormCategories].forEach(label=>{
-        const count=label==="All"?items.length:items.filter(p=>(p.subcategory||"Other Projects")===label).length;
+      filters.className=filterClass;
+      ["All",...filterCategories].forEach(label=>{
+        const count=label==="All"?items.length:items.filter(p=>(p.subcategory||fallback)===label).length;
         const button=document.createElement("button");
         button.type="button";
-        button.className="longform-filter"+(activeLongFormCategory===label?" active":"");
-        button.setAttribute("aria-pressed",String(activeLongFormCategory===label));
+        button.className=(isShorts?"shorts-filter":"longform-filter")+(filterState===label?" active":"");
+        button.setAttribute("aria-pressed",String(filterState===label));
         button.innerHTML='<span>'+label+'</span><small>'+count+'</small>';
         button.addEventListener("click",()=>{
-          activeLongFormCategory=label;
+          if(isShorts) activeShortsCategory=label;
+          else activeLongFormCategory=label;
           renderProjects();
         });
         filters.appendChild(button);
       });
       group.appendChild(filters);
-      if(activeLongFormCategory!=="All"){
-        visibleItems=items.filter(p=>(p.subcategory||"Other Projects")===activeLongFormCategory);
+      if(filterState!=="All"){
+        visibleItems=items.filter(p=>(p.subcategory||fallback)===filterState);
       }
     }
 
@@ -83,7 +91,7 @@ function renderProjects(){
       const card=document.createElement("button");
       card.className="project-card "+(p.type==="portrait"?"portrait":"");
       card.setAttribute("aria-label","Play "+p.title);
-      const cardCategory=category==="Videos"?(p.subcategory||"Other Projects"):category;
+      const cardCategory=(category==="Videos"||category==="Shorts")?(p.subcategory||(category==="Shorts"?"Other Shorts":"Other Projects")):category;
       card.innerHTML='<div class="thumb-wrap"><img loading="lazy" src="'+thumb(id)+'" alt="'+p.title+' thumbnail"><span class="thumb-play"><span>▶</span></span></div><div class="card-meta"><div><div class="card-title">'+p.title+'</div><div class="card-type">'+cardCategory+'</div></div><span class="card-index">'+String(i+1).padStart(2,"0")+'</span></div>';
       card.addEventListener("click",()=>openPlayer(p.url,p.type));
       grid.appendChild(card);
