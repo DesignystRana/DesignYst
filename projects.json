@@ -27,7 +27,7 @@
       "category": "Videos",
       "url": "https://youtu.be/QidmYe2rPLw",
       "type": "landscape",
-      "subcategory": "Tech & Talking"
+      "subcategory": "Podcast"
     },
     {
       "title": "Talking Head 02",
@@ -408,6 +408,33 @@
       "title": "Motion Graphic 01",
       "category": "Motion & Effect",
       "url": "https://drive.google.com/file/d/1NPPf0ISh_sMy5P1fHIMiEN4BGVHUWU53/view?usp=sharing",
+      "type": "landscape"
+    },
+    {
+      "title": "Vlog 01",
+      "category": "Videos",
+      "subcategory": "Vlog",
+      "url": "https://youtu.be/7bNScVhPkkM",
+      "type": "landscape"
+    },
+    {
+      "title": "Short 01",
+      "category": "Shorts",
+      "url": "https://youtube.com/shorts/nVQmvuFMKR8",
+      "type": "portrait"
+    },
+    {
+      "title": "AI Creation 03",
+      "category": "Videos",
+      "subcategory": "AI & Experimental",
+      "url": "https://youtu.be/XLrZftg062U",
+      "type": "landscape"
+    },
+    {
+      "title": "AI Creation 04",
+      "category": "Videos",
+      "subcategory": "AI & Experimental",
+      "url": "https://youtu.be/BRAySBgB9vI",
       "type": "landscape"
     }
   ]
